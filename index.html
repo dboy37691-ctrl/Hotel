@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Churchill Addis Ababa - Luxury Hotel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+        html { scroll-behavior: smooth; }
+        .gold-text { color: #d97706; }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.4)); }
+    </style>
+</head>
+<body class="text-slate-100">
+
+    <nav class="flex items-center justify-between px-8 py-6 sticky top-0 bg-slate-950/80 backdrop-blur-md z-50 border-b border-slate-800">
+        <div class="text-2xl font-bold tracking-widest text-amber-500">CHURCHILL</div>
+        <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest">
+            <a href="#rooms" class="hover:text-amber-500 transition">Rooms</a>
+            <a href="#dining" class="hover:text-amber-500 transition">Dining</a>
+            <a href="#contact" class="hover:text-amber-500 transition">Contact</a>
+        </div>
+        <button class="px-6 py-2 border border-amber-500 text-amber-500 hover:bg-amber-500 hover:text-white transition rounded-full text-sm">BOOK NOW</button>
+    </nav>
+
+    <header class="relative h-[80vh] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=2000')] bg-cover bg-center"></div>
+        <div class="hero-gradient absolute inset-0"></div>
+        <div class="relative text-center z-10 px-4">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 text-white">Pure Luxury & Comfort</h1>
+            <p class="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto mb-8">Experience refined accommodations inspired by the style of 8a2b54d38ea5cb131725396b75bd3837.jpg.</p>
+            <button class="bg-amber-600 hover:bg-amber-700 text-white px-10 py-4 rounded-lg font-semibold transition transform hover:scale-105">CHECK AVAILABILITY</button>
+        </div>
+    </header>
+
+    <section class="max-w-6xl mx-auto px-4 -mt-16 z-20 relative">
+        <div class="bg-slate-900 p-8 rounded-xl shadow-2xl grid grid-cols-1 md:grid-cols-4 gap-6 border border-slate-800">
+            <div>
+                <label class="text-xs uppercase text-slate-400 block mb-2">Check In</label>
+                <input type="date" class="w-full bg-slate-800 border-none rounded p-2 text-white outline-none">
+            </div>
+            <div>
+                <label class="text-xs uppercase text-slate-400 block mb-2">Check Out</label>
+                <input type="date" class="w-full bg-slate-800 border-none rounded p-2 text-white outline-none">
+            </div>
+            <div>
+                <label class="text-xs uppercase text-slate-400 block mb-2">Guests</label>
+                <select class="w-full bg-slate-800 border-none rounded p-2 text-white outline-none">
+                    <option>2 Guests</option>
+                    <option>1 Guest</option>
+                    <option>3+ Guests</option>
+                </select>
+            </div>
+            <div class="flex items-end">
+                <button class="w-full bg-amber-600 py-3 rounded text-white font-bold uppercase tracking-wider hover:bg-amber-500 transition">Find Room</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="rooms" class="py-24 px-4 max-w-7xl mx-auto">
+        <h2 class="text-4xl text-center mb-16 text-amber-500">Our Exclusive Rooms & Suites</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden rounded-lg mb-4 shadow-lg border border-slate-800">
+                    <img src="https://images.unsplash.com/photo-1618773928121-c37242e0163b?q=80&w=600&h=400&auto=format&fit=crop" alt="Deluxe Room" class="w-full h-64 object-cover transform group-hover:scale-105 transition duration-500">
+                </div>
+                <h3 class="text-2xl mb-2">Deluxe Room</h3>
+                <p class="text-slate-400 text-sm">Experience comfort with modern, elegant amenities.</p>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden rounded-lg mb-4 shadow-lg border border-slate-800">
+                    <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?q=80&w=600&h=400&auto=format&fit=crop" alt="Junior Suite" class="w-full h-64 object-cover transform group-hover:scale-105 transition duration-500">
+                </div>
+                <h3 class="text-2xl mb-2">Junior Suite</h3>
+                <p class="text-slate-400 text-sm">Spacious and sophisticated layout for a relaxing stay.</p>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden rounded-lg mb-4 shadow-lg border border-slate-800">
+                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?q=80&w=600&h=400&auto=format&fit=crop" alt="Executive Suite" class="w-full h-64 object-cover transform group-hover:scale-105 transition duration-500">
+                </div>
+                <h3 class="text-2xl mb-2">Executive Suite</h3>
+                <p class="text-slate-400 text-sm">Unmatched luxury with breathtaking city views.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-slate-900 border-t border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl mb-12 text-amber-500">Contact Us</h2>
+            <p class="text-slate-400 mb-12">For reservations or inquiries, please reach out to us directly.</p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 justify-items-center">
+                <p class="flex flex-col items-center text-slate-300"><span class="mb-2 text-amber-500 text-2xl">📍</span> Addis Ababa, Ethiopia</p>
+                <div class="flex flex-col items-center text-slate-300">
+                    <span class="mb-2 text-amber-500 text-2xl">📞</span>
+                    <p>+251 913 13 91 25 (Mr. Yibeltal)</p>
+                    <p>+251 911 221 748</p>
+                </div>
+                <p class="flex flex-col items-center text-slate-300"><span class="mb-2 text-amber-500 text-2xl">✉️</span> churchillhotel@ethionet.et</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-slate-600 text-sm border-t border-slate-800">
+        <p>&copy; 2026 Churchill Addis Ababa. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
